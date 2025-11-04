@@ -1,0 +1,9 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#f3f4f6"/>
+  <text x="150" y="140" font-family="Arial" font-size="20" fill="#6b7280" text-anchor="middle">
+    微信公众号二维码
+  </text>
+  <text x="150" y="170" font-family="Arial" font-size="16" fill="#9ca3af" text-anchor="middle">
+    请替换为实际二维码
+  </text>
+</svg>

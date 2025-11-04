@@ -1,0 +1,41 @@
+{
+  "name": "n8n-learn",
+  "version": "1.0.0",
+  "description": "n8n 学习教程网站 - 从入门到精通",
+  "main": "index.js",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "server": "node server/index.js",
+    "dev": "npm run server & npm run docs:dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaoli20250925/n8n-learn.git"
+  },
+  "keywords": [
+    "n8n",
+    "automation",
+    "workflow",
+    "tutorial",
+    "vitepress"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/xiaoli20250925/n8n-learn/issues"
+  },
+  "homepage": "https://github.com/xiaoli20250925/n8n-learn#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@vueuse/core": "^14.0.0",
+    "axios": "^1.13.1",
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.22"
+  }
+}
